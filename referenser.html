@@ -9,7 +9,7 @@
     <script src="js/script.js" defer></script>
 </head>
 <body class="page">
-    <header class="site-header">
+    <header class="navigation-bar">
         <nav class="main-nav" aria-label="Huvudmeny">
             <ul class="main-nav__list">
                 <li class="main-nav__item"><a class="main-nav__link" href="index.html">Hem</a></li>
@@ -22,7 +22,7 @@
         </nav>
     </header>
 
-    <main class="site-main">
+    <main class="content-panel">
         <section class="testimonials">
             <h1 class="testimonials__title">Referenser och omdömen</h1>
             <p class="testimonials__intro">Här visas påhittade omdömen från en handledare och en gruppmedlem. Personerna och omdömena är fiktiva och ingår i kursprojektet.</p>
@@ -37,27 +37,27 @@
             </div>
 
             <div class="testimonials__list" data-js-target="testimonials.container" aria-live="polite">
-                <article class="testimonials-card">
-                    <h2 class="testimonials-card__author">Alex Berg - Handledare</h2>
-                    <blockquote class="testimonials-card__quote">
-                        <p class="testimonials-card__text">"Mr. X är en strukturerad och noggrann lagspelare som alltid sätter användarens behov och tillgänglighet i första rummet."</p>
+                <article class="testimonial-card" data-category="arbete">
+                    <h2 class="testimonial-card__author">Alex Berg - Handledare</h2>
+                    <blockquote class="testimonial-card__quote">
+                        <p class="testimonial-card__text">"Mr. X är en strukturerad och noggrann lagspelare som alltid sätter användarens behov och tillgänglighet i första rummet."</p>
                     </blockquote>
-                    <p class="testimonials-card__role">Projektledare på Fiktiva Webbbyrån AB</p>                    
+                    <p class="testimonial-card__role">Projektledare på Fiktiva Webbbyrån AB</p>                    
                 </article>
 
-                <article class="testimonials-card testimonials-card--featured">
-                    <h2 class="testimonials-card__author">Sara Lind - Gruppmedlem</h2>
-                    <blockquote class="testimonials-card__quote">
-                        <p class="testimonials-card__text">"Väldigt duktig på att hålla ordning i GitHub och se till att hela teamet följer överenskommen struktur."</p>
+                <article class="testimonial-card testimonial-card--featured" data-category="studier">
+                    <h2 class="testimonial-card__author">Sara Lind - Gruppmedlem</h2>
+                    <blockquote class="testimonial-card__quote">
+                        <p class="testimonial-card__text">"Väldigt duktig på att hålla ordning i GitHub och se till att hela teamet följer överenskommen struktur."</p>
                     </blockquote>
-                    <p class="testimonials-card__role">Utvecklare i kursprojektet GIK32J</p>
+                    <p class="testimonial-card__role">Utvecklare i kursprojektet GIK32J</p>
                 </article>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <p class="site-footer__text">&copy; 2026 Mr. X. Alla rättigheter förbehållna.</p>
+    <footer class="site-info">
+        <p class="site-info__copyright">&copy; 2026 Mr. X. Alla rättigheter förbehållna.</p>
     </footer>
 </body>
 </html>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,41 +9,48 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
+
 <body class="page">
-  <header class="site-header">
+  <header class="navigation-bar">
     <nav class="main-nav" aria-label="Huvudmeny">
       <ul class="main-nav__list">
         <li class="main-nav__item"><a class="main-nav__link" href="index.html">Hem</a></li>
         <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
-        <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="projekt.html" aria-current="page">Projekt</a></li>
+        <li class="main-nav__item"><a class="main-nav__link main-nav__link--active" href="projekt.html"
+            aria-current="page">Projekt</a></li>
         <li class="main-nav__item"><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
         <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
         <li class="main-nav__item"><a class="main-nav__link" href="referenser.html">Referenser</a></li>
       </ul>
     </nav>
-</header>
+  </header>
 
-  <main class="site-main">
+  <main class="content-panel">
     <section class="projects">
       <h1 class="projects__title">Mina projekt</h1>
 
-      <article class="project-card project-card--featured"
-               data-js-action="toggle-details"
-               data-project-id="proj-1"
-               data-js-target="project-details">
-        <h2 class="project-card__title">Digital Portfolio</h2>
-        <img class="project-card__image" src="images/projekt1.jpg" alt="Skärmdump av digital portfolio" width="400" height="250">
-        <p class="project-card__text">I det här gruppprojektet bygger jag en digital portfolio som presenterar mig, mina kunskaper och min utbildning. Vi använder HTML för innehållet och CSS för utseendet.</p>
+      <article class="project-card project-card--featured">
 
-        <div id="project-details" class="project-card__details project-card__details--hidden">
+        <h2 class="project-card__title">Digital Portfolio</h2>
+        <img class="project-card__image" src="images/projekt1.jpg" alt="Skärmdump av digital portfolio" width="400"
+          height="250">
+        <p class="project-card__text">I det här gruppprojektet bygger jag en digital portfolio som presenterar mig, mina
+          kunskaper och min utbildning. Vi använder HTML för innehållet och CSS för utseendet.</p>
+        <!-- JS: Knappen visar eller döljer projektets detaljer. -->
+          <button class="project-card__button" type="button" data-js-action="toggle-details" data-target="project-details"
+          aria-controls="project-details" aria-expanded="false">
+          Visa detaljer
+        </button>
+        <div id="project-details" class="project-card__details" data-js-target="project-details" hidden>
           <p>Jag tränar på semantiska element, BEM och samarbete med GitHub.</p>
         </div>
       </article>
     </section>
   </main>
-  
-  <footer class="site-footer">
-    <p class="site-footer__text">&copy; 2026 Mr. X</p>
+
+  <footer class="site-info">
+    <p class="site-info__copyright">&copy; 2026 Mr. X</p>
   </footer>
 </body>
+
 </html>

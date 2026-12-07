@@ -9,7 +9,7 @@
     <script src="js/script.js" defer></script>
 </head>
 <body class="page">
-    <header class="site-header">
+    <header class="navigation-bar">
         <nav class="main-nav" aria-label="Huvudmeny">
             <ul class="main-nav__list">
                 <li class="main-nav__item"><a class="main-nav__link" href="index.html">Hem</a></li>
@@ -22,7 +22,7 @@
         </nav>
     </header>
 
-    <main class="site-main">
+    <main class="content-panel">
         <section class="contact">
             <h1 class="contact__title">Svar från kontaktformuläret</h1>
             
@@ -72,8 +72,8 @@
         </section>
     </main>
 
-    <footer class="site-footer">
-        <p class="site-footer__text">&copy; 2026 Mr. X</p>
+    <footer class="site-info">
+        <p class="site-info__copyright">&copy; 2026 Mr. X</p>
     </footer>
 </body>
 </html>
